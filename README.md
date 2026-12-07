@@ -77,7 +77,7 @@
 
 | 🚀 Project | 📝 Highlights & Architecture | 🛠️ Tech Stack | 📅 Uploaded |
 | :--- | :--- | :---: | :---: |
-| **[Yantra-Pulse](https://github.com/gourab354/Yantra-Pulse)** | wait n watch | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> | `Dec 2026` |
+| **[STM32F411CE-Flight-Controller](https://github.com/gourab354/STM32F411CE-Flight-Controller)** | go through the repo | `Embedded/Hardware` | `Dec 2026` |
 | **[CIRCUITFLOW-AI](https://github.com/gourab354/CIRCUITFLOW-AI)** | AI-powered PCB design software that transforms natural language circuit descriptions into editable schematics and PCB layouts, making electronics design accessible to everyone. | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Nov 2026` |
 | **[EquationX](https://github.com/gourab354/EquationX)** | Turning Pixels into Mathematics | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Nov 2026` |
 | **[PhantomBLE](https://github.com/gourab354/PhantomBLE)** | GGG | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C"/> | `Oct 2026` |
@@ -86,7 +86,7 @@
 
 </div>
 
-<p align="right"><sub>⚡ <i>Auto-tracked <b>34 repositories</b> · Last synced: <code>07 Dec 2026 | 11:07 AM IST</code></i></sub></p>
+<p align="right"><sub>⚡ <i>Auto-tracked <b>34 repositories</b> · Last synced: <code>07 Dec 2026 | 11:33 PM IST</code></i></sub></p>
 <!-- RECENT_PROJECTS:END -->
 
 ---

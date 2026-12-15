@@ -77,16 +77,16 @@
 
 | 🚀 Project | 📝 Highlights & Architecture | 🛠️ Tech Stack | 📅 Uploaded |
 | :--- | :--- | :---: | :---: |
+| **[TurtleBot3-gazebo](https://github.com/gourab354/TurtleBot3-gazebo)** | GGG | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> | `Dec 2026` |
 | **[Smart-esp](https://github.com/gourab354/Smart-esp)** | GGG | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Dec 2026` |
 | **[10CH-Logic-Level-Shifter-with-SN74LVC8T245PWR-and-SN74LVC2T45DCTR](https://github.com/gourab354/10CH-Logic-Level-Shifter-with-SN74LVC8T245PWR-and-SN74LVC2T45DCTR)** | GGG | `Embedded/Hardware` | `Dec 2026` |
 | **[DS18B20-Temperature-Sensor-testing](https://github.com/gourab354/DS18B20-Temperature-Sensor-testing)** | GGG | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> | `Dec 2026` |
 | **[STM32F411CE-Flight-Controller](https://github.com/gourab354/STM32F411CE-Flight-Controller)** | go through the repo | `Embedded/Hardware` | `Dec 2026` |
 | **[CIRCUITFLOW-AI](https://github.com/gourab354/CIRCUITFLOW-AI)** | AI-powered PCB design software that transforms natural language circuit descriptions into editable schematics and PCB layouts, making electronics design accessible to everyone. | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Nov 2026` |
-| **[EquationX](https://github.com/gourab354/EquationX)** | Turning Pixels into Mathematics | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Nov 2026` |
 
 </div>
 
-<p align="right"><sub>⚡ <i>Auto-tracked <b>37 repositories</b> · Last synced: <code>14 Dec 2026 | 05:23 PM IST</code></i></sub></p>
+<p align="right"><sub>⚡ <i>Auto-tracked <b>38 repositories</b> · Last synced: <code>15 Dec 2026 | 02:47 PM IST</code></i></sub></p>
 <!-- RECENT_PROJECTS:END -->
 
 ---

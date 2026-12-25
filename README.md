@@ -77,16 +77,16 @@
 
 | 🚀 Project | 📝 Highlights & Architecture | 🛠️ Tech Stack | 📅 Uploaded |
 | :--- | :--- | :---: | :---: |
+| **[Yantra-Pulse](https://github.com/gourab354/Yantra-Pulse)** | wait n watch | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> | `Dec 2026` |
 | **[TurtleBot3-gazebo](https://github.com/gourab354/TurtleBot3-gazebo)** | GGG | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> | `Dec 2026` |
 | **[Smart-esp](https://github.com/gourab354/Smart-esp)** | GGG | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> | `Dec 2026` |
 | **[10CH-Logic-Level-Shifter-with-SN74LVC8T245PWR-and-SN74LVC2T45DCTR](https://github.com/gourab354/10CH-Logic-Level-Shifter-with-SN74LVC8T245PWR-and-SN74LVC2T45DCTR)** | GGG | `Embedded/Hardware` | `Dec 2026` |
 | **[DS18B20-Temperature-Sensor-testing](https://github.com/gourab354/DS18B20-Temperature-Sensor-testing)** | GGG | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> | `Dec 2026` |
 | **[STM32F411CE-Flight-Controller](https://github.com/gourab354/STM32F411CE-Flight-Controller)** | go through the repo | `Embedded/Hardware` | `Dec 2026` |
-| **[Yantra-Pulse](https://github.com/gourab354/Yantra-Pulse)** | wait n watch | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> | `Dec 2026` |
 
 </div>
 
-<p align="right"><sub>⚡ <i>Auto-tracked <b>39 repositories</b> · Last synced: <code>25 Dec 2026 | 09:36 AM IST</code></i></sub></p>
+<p align="right"><sub>⚡ <i>Auto-tracked <b>39 repositories</b> · Last synced: <code>25 Dec 2026 | 06:24 PM IST</code></i></sub></p>
 <!-- RECENT_PROJECTS:END -->
 
 ---

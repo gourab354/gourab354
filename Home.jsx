@@ -6,8 +6,8 @@ import Lanyard from './Lanyard';
 
 const Home = () => {
   const stats = [
-    { label: '4×', value: 'Hackathon Winner', icon: Trophy, color: 'from-amber-400 to-amber-600' },
-    { label: '9×', value: 'Hackathon Finalist', icon: Zap, color: 'from-cyan-400 to-cyan-600' },
+    { label: '5×', value: 'Hackathon Winner', icon: Trophy, color: 'from-amber-400 to-amber-600' },
+    { label: '10×', value: 'Hackathon Finalist', icon: Zap, color: 'from-cyan-400 to-cyan-600' },
     { label: '2×', value: '1st Prize @ FOSET', icon: Trophy, color: 'from-green-400 to-green-600' },
     { label: '8+', value: 'Robotics & IoT Projects', icon: Code2, color: 'from-purple-400 to-purple-600' },
   ];

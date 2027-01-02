@@ -3,14 +3,14 @@
   <img src="https://github.com/muhammad-fiaz/muhammad-fiaz/assets/75434191/fd716229-fbd9-46d3-8ccd-3697ffe7e41a" width="100%" alt="marginline"/>
   <div align="center">
     <img src="https://github.com/muhammad-fiaz/muhammad-fiaz/assets/75434191/3325b60b-6565-45da-ab3e-9d31341c1b5b" width="1.75%" align="left" alt="flame1"/>
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2600&pause=1800&color=00FFFF&center=true&vCenter=true&width=940&lines=Hey%2C+I'm+Gourab+%E2%80%94+Robotics+%26+IoT+Architect;4%C3%97+Hackathon+WINNER+%F0%9F%8F%86+%7C+9%C3%97+Finalist+%E2%9A%A1;Building+Autonomous+Drones+%26+Quadrupeds+%F0%9F%A6%BE;Hardware+Talks%2C+Software+Listens+%E2%80%94+I+Engineer+Both" alt="Gourab Portfolio Header" width="90%" align="middle"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2600&pause=1800&color=00FFFF&center=true&vCenter=true&width=940&lines=Hey%2C+I'm+Gourab+%E2%80%94+Robotics+%26+IoT+Architect;5%C3%97+Hackathon+WINNER+%F0%9F%8F%86+%7C+10%C3%97+Finalist+%E2%9A%A1;Building+Autonomous+Drones+%26+Quadrupeds+%F0%9F%A6%BE;Hardware+Talks%2C+Software+Listens+%E2%80%94+I+Engineer+Both" alt="Gourab Portfolio Header" width="90%" align="middle"/>
     <img src="https://github.com/muhammad-fiaz/muhammad-fiaz/assets/75434191/3325b60b-6565-45da-ab3e-9d31341c1b5b" width="1.75%" align="right" alt="flame2"/>
   </div>
   <img src="https://github.com/muhammad-fiaz/muhammad-fiaz/assets/75434191/fd716229-fbd9-46d3-8ccd-3697ffe7e41a" width="100%" alt="marginline"/>
 
   ### 🦾 Robotics Architect · Embedded Systems · Computer Vision & AI
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=4%C3%97+Hackathon+WINNER+%F0%9F%8F%86+%7C+9%C3%97+Hackathon+FINALIST+%E2%9A%A1;2%C3%97+FOSET+1st+Prize+Winner+%F0%9F%A5%87+%7C+Tech+Innovator;Computer+Vision+%7C+Gesture+Drones+%7C+Quadruped+Robotics;ESP32+%7C+Raspberry+Pi+%7C+TensorFlow+%7C+C%2B%2B+%7C+Python)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=5%C3%97+Hackathon+WINNER+%F0%9F%8F%86+%7C+10%C3%97+Hackathon+FINALIST+%E2%9A%A1;2%C3%97+FOSET+1st+Prize+Winner+%F0%9F%A5%87+%7C+Tech+Innovator;Computer+Vision+%7C+Gesture+Drones+%7C+Quadruped+Robotics;ESP32+%7C+Raspberry+Pi+%7C+TensorFlow+%7C+C%2B%2B+%7C+Python)](https://git.io/typing-svg)
 
   <br/>
 
@@ -29,13 +29,13 @@
 
 | 🥇 Hackathon Record | ⚡ Competitive Edge | 🦾 Engineering Focus |
 | :---: | :---: | :---: |
-| **`4×` Hackathon Champion** 🏆 | **`9×` Hackathon Finalist** 🎖️ | **Autonomous Robotics & Drones** 🛸 |
+| **`5×` Hackathon Champion** 🏆 | **`10×` Hackathon Finalist** 🎖️ | **Autonomous Robotics & Drones** 🛸 |
 | **`2×` FOSET 1st Prize** 🥇 | **`100%` Hands-On Hardware & AI** 🧠 | **Quadruped Kinematics & CV** 🦾 |
 
 <br/>
 
-[![Hackathon Winner](https://img.shields.io/badge/4x_Hackathon-WINNER_🏆-FFD700?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
-[![Hackathon Finalist](https://img.shields.io/badge/9x_Hackathon-FINALIST_⚡-00FFFF?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
+[![Hackathon Winner](https://img.shields.io/badge/5x_Hackathon-WINNER_🏆-FFD700?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
+[![Hackathon Finalist](https://img.shields.io/badge/10x_Hackathon-FINALIST_⚡-00FFFF?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
 [![FOSET State Champion](https://img.shields.io/badge/2x_FOSET-1ST_PRIZE_🥇-39FF14?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
 [![Hardware Hacker](https://img.shields.io/badge/Hardware-HACKER_👾-FF00AA?style=for-the-badge&labelColor=0d1117)](https://github.com/gourab354)
 
@@ -56,7 +56,7 @@
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │  OPERATIVE     : Gourab                                                      │
 │  DISCIPLINE    : Robotics, Embedded Systems, Computer Vision & AI            │
-│  ACCOLADES    : 4x Hackathon Winner 🏆 | 9x Finalist ⚡ | 2x FOSET Champion │
+│  ACCOLADES    : 5x Hackathon Winner 🏆 | 10x Finalist ⚡ | 2x FOSET Champion│
 │  CURRENT LAB   : Autonomous Gesture Drones & 4-Legged Spider Crawlers        │
 │  CORE MENTOR   : "Hardware talks, software listens — I engineer the bridge." │
 └──────────────────────────────────────────────────────────────────────────────┘
@@ -64,7 +64,7 @@
 
 > **I don't just write code; I construct physical systems that perceive, think, and execute in real space.**
 > 
-> From bare-metal firmware on **ESP32 & STM32**, to real-time **Computer Vision with OpenCV**, to distributed web platforms, I architect end-to-end autonomous tech. With **4 hackathon victories** and **9 national/collegiate finals appearances**, I turn complex engineering problems into deployable, high-impact systems under relentless 24-48h hackathon deadlines.
+> From bare-metal firmware on **ESP32 & STM32**, to real-time **Computer Vision with OpenCV**, to distributed web platforms, I architect end-to-end autonomous tech. With **5 hackathon victories** and **10 national/collegiate finals appearances**, I turn complex engineering problems into deployable, high-impact systems under relentless 24-48h hackathon deadlines.
 
 ---
 

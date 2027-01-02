@@ -178,16 +178,16 @@
     <text x="258" y="165" class="val">&amp; Quadruped Robotics</text>
   </g>
 
-  <!-- CARD 3: Hackathon Trophy Core (9x Finalist & 4x Winner) -->
+  <!-- CARD 3: Hackathon Trophy Core (10x Finalist & 5x Winner) -->
   <g class="card c3">
     <rect x="474" y="92" width="238" height="84" rx="10" fill="url(#cardBgGrad)" stroke="#ffd700" stroke-width="1.2" stroke-opacity="0.45"/>
     <text x="486" y="110" class="label">// HACKATHON GLORY</text>
     <text x="486" y="130">
-      <tspan class="badge-gold">4×</tspan>
+      <tspan class="badge-gold">5×</tspan>
       <tspan class="val" font-weight="bold"> Hackathon WINNER 🏆</tspan>
     </text>
     <text x="486" y="148">
-      <tspan class="badge-bold">9×</tspan>
+      <tspan class="badge-bold">10×</tspan>
       <tspan class="val"> Hackathon Finalist ⚡</tspan>
     </text>
     <text x="486" y="165">

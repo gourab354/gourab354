@@ -29,7 +29,7 @@ rows_data = [
     ("Role", "Robotics & IoT Architect • Computer Vision"),
     ("Origin", "Howrah, West Bengal, India"),
     ("Education", "B.Tech ECE, Academy of Technology (MAKAUT)"),
-    ("Status", "4x Hackathon Winner • Building • Shipping"),
+    ("Status", "5x Hackathon Winner • Building • Shipping"),
     ("ToolChain", "PlatformIO, Git, VS Code, Linux, KiCad, ROS, Docker"),
     ("Core.Lang", "C • C++ • Python • JavaScript • TypeScript"),
     ("Core.Hardware", "ESP32 • STM32 • Arduino • Raspberry Pi"),
